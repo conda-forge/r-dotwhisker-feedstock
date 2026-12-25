@@ -3,7 +3,7 @@
 
 package:
   name: r-dotwhisker
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fde3e9d34af0b34f76ebfa2002e02e7114b18798aa617e9e96b8a4842938092a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
